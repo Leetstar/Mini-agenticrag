@@ -1,5 +1,5 @@
 1) Ingestion.py
-   ##
-   ``bash
-   python data/documents/faiss_index/retrieval.py
-   ``
+   
+   ```bash
+   python data/documents/faiss_index/ingestion.py
+   ```
