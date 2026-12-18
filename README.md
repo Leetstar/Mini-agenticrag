@@ -96,6 +96,10 @@ information from previous interactions.
 ```
 
 3)answer.py
+```bash
+ python data/documents/faiss_index/answer.py
+```
+
 Output:
 ```bash
 Environment file: C:\Users\HP\Downloads\Mini-AgenticRAG\data\documents\faiss_index\.env
