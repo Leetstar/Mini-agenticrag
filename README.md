@@ -94,3 +94,39 @@ information from previous interactions.
 
 ========== RETRIEVAL COMPLETED ==========
 ```
+
+3)answer.py
+Output:
+```bash
+Environment file: C:\Users\HP\Downloads\Mini-AgenticRAG\data\documents\faiss_index\.env
+File exists: True
+Initializing RAG Answerer...
+Initializing Hybrid Retriever...
+Chunks loaded: 3
+Loading embedding model...
+Loading FAISS index...
+FAISS index loaded successfully.
+Initializing BM25...
+Loading Cross-Encoder model...
+Hybrid Retriever initialized successfully!
+RAG Answerer initialized successfully!
+
+Retrieving relevant documents...
+Reranking 3 candidates...
+Generating answer using Groq LLM...
+
+========== FINAL ANSWER ==========
+Retrieval‑Augmented Generation (RAG) is a technique that combines two parts:
+
+1. **Retrieval** – a component searches a knowledge base to find relevant information.  
+2. **Generation** – a large language model then uses the retrieved material as context to produce answers that are grounded in real data.
+
+By linking retrieval with generation, RAG helps the model give more accurate and fact‑based responses. [S1]
+
+========== SOURCES ==========
+S1: rag (rag.txt)
+S2: vector_database (vector_database.txt)
+S3: agents (agents.txt)
+
+========== RAG COMPLETED ==========
+```
