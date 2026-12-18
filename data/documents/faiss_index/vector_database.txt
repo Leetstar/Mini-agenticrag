@@ -1,0 +1,11 @@
+Vector Databases
+
+FAISS is a library for efficient similarity search.
+
+BM25 is a keyword-based ranking algorithm.
+
+Reciprocal Rank Fusion combines multiple
+ranked retrieval results.
+
+Cross-Encoder reranking evaluates the relevance
+between a query and retrieved document.
