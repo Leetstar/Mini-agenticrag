@@ -1,0 +1,12 @@
+Retrieval Augmented Generation
+
+RAG combines information retrieval with
+large language model generation.
+
+The retrieval component searches a knowledge base.
+
+The generation component uses retrieved context
+to produce grounded answers.
+
+Hybrid search combines semantic search
+and keyword-based search.
